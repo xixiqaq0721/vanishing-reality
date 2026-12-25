@@ -71,7 +71,10 @@
     "vue-eslint-parser": "^10.5.1",
     "vue-loader": "^17.4.2",
     "vue-style-loader": "^4.1.3",
+<<<<<<< HEAD
     "vue-tsc": "^3.4.4",
+=======
+>>>>>>> e0cca34b2292912ef0238c8c149d8408d776467e
     "webpack": "^5.114.3",
     "webpack-cli": "^7.3.4",
     "webpack-obfuscator": "^3.7.0",
